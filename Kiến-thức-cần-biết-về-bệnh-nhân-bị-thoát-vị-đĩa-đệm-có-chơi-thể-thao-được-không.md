@@ -11,12 +11,12 @@ Chính vì vậy để trả lời cho câu hỏi bệnh nhân thoát vị đĩa
 Theo nghiên cứu có thể xếp chơi thể thao là một trong những nguyên nhân thúc đẩy bệnh thoát vị đĩa đệm ở nhiều bệnh nhân. Chơi thể thao luôn được nhắc đến là phương pháp rèn luyện cơ thể khỏe mạnh, sức khỏe dồi dào. Tuy nhiên, trong một số trường hợp chơi thể thao gây chèn ép lên cột sống, áp lực giữa hai đốt sống lớn khiến đĩa đệm bị tổn thương dẫn đến thoát vị đĩa đệm.như người chơi không không khởi động trước hoặc khởi động sơ sài khiến cột sống, các cơ, dây chằng không kịp thích nghi với những động tác mạnh rất dễ bị tổn thương, kéo căng, tư thế, kỹ thuật thực hiện sai.
 Ngoài ra, trong một số trường hợp chơi các môn thể thao mạnh như đá bóng, bóng chuyền,… có thể dẫn đến những va chạm mạnh, người chơi bị ngã dẫn đến chấn thương vùng cột sống, lâu dần không được chăm sóc dẫn đến bị lão hóa cột sống rồi đến lệch đĩa đệm
 
-## Vậy bệnh nhân thoát vị đĩa đệm có nên chơi thể thao không?
+## Vậy bệnh nhân thoát vị đĩa đệm có chơi thể thao được không?
 
 Có thể khẳng định rằng bệnh nhân thoát vị đĩa đệm nên chơi thể thao để hỗ trợ đắc lực cho quá trình điều trị khỏi bệnh. Tập luyện, chơi thể thao hàng ngày giúp người bệnh không chỉ nâng cao sức khỏe, tăng cường hệ miễn dịch chống lại bệnh tật mà còn giúp xương khớp chắc khỏe, ngăn chặn tình trạng teo cơ, cứng cơ, bại liệt, tê bì chân tay, do cột sống bị tổn thương, ít vận động.
 Có một số lưu ý đó là người bệnh thoát vị đĩa đệm nên chơi những môn thể thao nào và không nên chơi những môn thể thao nào, cần chú ý đến bài khởi động trước khi vào tập luyện, đồng thời tìm hiểu kỹ thuật chơi đúng để không gây áp lực chèn ép lên cột sống, đặc biệt là gây lồi đĩa đệm.
 Người bệnh nên tránh các môn thể thao mạnh như: Bóng rổ, Bóng đá, Cầu lông, Bóng chày, Tennis, Cử tạ…
-Người bệnh có thể chơi các môn như tập xà, đi bộ, đạp xe, bơi lội, yoga,…Để có môn thể thao phù hợp với bản thân nhất đem lại hiệu quả hỗ trợ điều trị bệnh tốt, người bệnh nên hỏi ý kiến bác sĩ về bài tập, thời gian, mức độ tập luyện phù hợp với tình trạng sức khỏe.
+Người bệnh có thể chơi các môn như tập xà, đi bộ, đạp xe, bơi lội, yoga,…Để có môn thể thao phù hợp với bản thân nhất đem lại hiệu quả hỗ trợ điều trị bệnh tốt, người bệnh nên hỏi ý kiến bác sĩ về thoát vị đĩa đệm có chơi thể thao được không, bài tập, thời gian, mức độ tập luyện phù hợp với tình trạng sức khỏe.
 Một số môn thể thao bệnh nhân thoát vị đĩa đệm nên chơi.
 Đây là các môn thể thao vừa giúp cột sống vận động, kéo dãn cột sống một cách tự nhiên, phù hợp với người có cột sống đang còn yếu, đồng thời vừa giúp nâng cao sức khỏe và tinh thần của người bệnh.
 
@@ -34,7 +34,7 @@ Yoga là một phương pháp không chỉ rất tốt cho cơ thể chú trọn
 
 ## Môn thể thao bệnh nhân thoát vị đĩa đệm cần phải tránh
 
-### Các môn thể thao đòi hỏi người chơi phải chạy nhanh
+### Các môn thể thao đòi hỏi người thoát vị đĩa đệm có chơi thể thao được không phải chạy nhanh
 
 Nếu người bệnh chạy nhanh, liên tục các đốt sống cũng liên tục va chạm, đè ép lên nhau, trong khi đó đĩa đệm đang tổn thương mất khả năng lót giữa hai đốt sống. Điều này dẫn đến làm tăng các triệu chứng của bệnh cũng như khiến bệnh chuyển biến xấu hơn, các cơn đau nhức dữ dội hơn. Chính vì vậy người bệnh nên tránh các môn thể thao như đá bóng, bóng chuyền, tennis, cầu lông…
 
